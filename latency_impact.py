@@ -1,0 +1,1 @@
+def latency_score(ms): return max(0,1-ms/500)

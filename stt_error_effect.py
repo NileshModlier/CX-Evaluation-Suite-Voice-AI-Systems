@@ -1,0 +1,1 @@
+def critical_error_rate(errors): return sum(errors)/len(errors)
